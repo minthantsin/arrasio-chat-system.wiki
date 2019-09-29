@@ -1,4 +1,4 @@
-Here are some screenshots of the game with chat system.
+Here are some screenshots of the game with chat system in action.
 
 [Start page]
 https://imgur.com/1wbe7Ij
